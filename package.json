@@ -1,0 +1,12 @@
+{
+  "name": "alcovia-tool-layer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tool layer for the Alcovia assistant: 8 tools over HTTP with access rules enforced in code.",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  }
+}
